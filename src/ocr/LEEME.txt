@@ -1,0 +1,10 @@
+spa.traineddata.gz es el modelo de español del motor de reconocimiento de texto
+Tesseract (variante "best_int" de tessdata). Lo usa src/lib/importer/read-file.ts
+para leer fotos y PDF escaneados dentro del servidor, sin enviar el archivo a
+ningún servicio externo.
+
+Origen: paquete npm @tesseract.js-data/spa 1.0.0 (carpeta 4.0.0_best_int).
+Licencia: Apache License 2.0 (https://github.com/tesseract-ocr/tessdata_best).
+
+Si este archivo falta, el lector descarga el modelo de internet la primera vez
+y lo guarda en la carpeta temporal del sistema.
